@@ -1,6 +1,6 @@
 FROM debian:bookworm-slim
 
-LABEL maintainer="@Kakoolnews" \
+LABEL maintainer="BLACKOUT" \
       description="VLESS proxy via GitHub Codespaces"
 
 COPY install.sh /app/install.sh
